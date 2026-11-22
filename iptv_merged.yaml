@@ -388,6 +388,7 @@ payload:
   - IP-CIDR,23.239.31.26/32,no-resolve
   - IP-CIDR,42.118.166.112/32,no-resolve
   - IP-CIDR,42.118.166.114/32,no-resolve
+  - IP-CIDR,42.200.172.156/32,no-resolve
   - IP-CIDR,43.250.127.174/32,no-resolve
   - IP-CIDR,43.250.127.96/32,no-resolve
   - IP-CIDR,45.139.122.199/32,no-resolve
@@ -456,6 +457,7 @@ payload:
   - IP-CIDR,84.17.63.120/32,no-resolve
   - IP-CIDR,84.17.63.121/32,no-resolve
   - IP-CIDR,87.120.127.52/32,no-resolve
+  - IP-CIDR,88.210.39.35/32,no-resolve
   - IP-CIDR,89.187.177.159/32,no-resolve
   - IP-CIDR,89.187.178.117/32,no-resolve
   - IP-CIDR,89.187.178.119/32,no-resolve
