@@ -262,6 +262,8 @@ payload:
   - DOMAIN-SUFFIX,pb-xp0ozx9lyqeiv.akamaized.net
   - DOMAIN-SUFFIX,pb-zjy36qhp8e8cz.akamaized.net
   - DOMAIN-SUFFIX,php.jdshipin.com
+  - DOMAIN-SUFFIX,play-sh-qudao.quklive
+  - DOMAIN-SUFFIX,play-sh-qudao.quklive.com
   - DOMAIN-SUFFIX,play-sh13.quklive
   - DOMAIN-SUFFIX,play-sh13.quklive.com
   - DOMAIN-SUFFIX,poolc6cg1ead.airspace-cdn.cbsivideo.com
@@ -337,6 +339,8 @@ payload:
   - IP-CIDR,172.110.219.254/32,no-resolve
   - IP-CIDR,181.233.125.146/32,no-resolve
   - IP-CIDR,181.233.127.95/32,no-resolve
+  - IP-CIDR,185.149.233.121/32,no-resolve
+  - IP-CIDR,185.149.233.98/32,no-resolve
   - IP-CIDR,185.243.7.161/32,no-resolve
   - IP-CIDR,185.6.14.43/32,no-resolve
   - IP-CIDR,185.6.14.51/32,no-resolve
