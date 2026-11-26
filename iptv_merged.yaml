@@ -390,6 +390,7 @@ payload:
   - IP-CIDR,213.183.47.82/32,no-resolve
   - IP-CIDR,23.237.104.106/32,no-resolve
   - IP-CIDR,23.239.31.26/32,no-resolve
+  - IP-CIDR,23.80.81.134/32,no-resolve
   - IP-CIDR,42.118.166.112/32,no-resolve
   - IP-CIDR,42.118.166.114/32,no-resolve
   - IP-CIDR,42.200.172.156/32,no-resolve
