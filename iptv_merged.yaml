@@ -98,6 +98,7 @@ payload:
   - DOMAIN-SUFFIX,cdn15.163189.xyz
   - DOMAIN-SUFFIX,cdn3.indevs.in
   - DOMAIN-SUFFIX,cdn6.cc.cd
+  - DOMAIN-SUFFIX,cdnlivetv.tv
   - DOMAIN-SUFFIX,cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv
   - DOMAIN-SUFFIX,ch1.live
   - DOMAIN-SUFFIX,ch2.live
@@ -291,6 +292,7 @@ payload:
   - DOMAIN-SUFFIX,sk.delivery.roku.com
   - DOMAIN-SUFFIX,slh.kop.homes
   - DOMAIN-SUFFIX,smt.1678520.xyz
+  - DOMAIN-SUFFIX,stream.bottledesk.net
   - DOMAIN-SUFFIX,taifood-blog.asia
   - DOMAIN-SUFFIX,tencent-stream.kksmg.com
   - DOMAIN-SUFFIX,testpush.jumpdd.cn
