@@ -202,6 +202,7 @@ DOMAIN-SUFFIX,gvqzylrx77.execute-api.ap-southeast-2.amazonaws.com
 DOMAIN-SUFFIX,hls-beacons-us.xumo.com
 DOMAIN-SUFFIX,hoytv-live-stream.hoy.tv
 DOMAIN-SUFFIX,i.mjh.nz
+DOMAIN-SUFFIX,infinitetv.xyz
 DOMAIN-SUFFIX,init.avif
 DOMAIN-SUFFIX,iptv.yang-1989.xyz
 DOMAIN-SUFFIX,ipv4.pluto.tv
@@ -219,6 +220,7 @@ DOMAIN-SUFFIX,live-content-cf.xumo.com
 DOMAIN-SUFFIX,live20.bozztv.com
 DOMAIN-SUFFIX,live5.tdm.com.mo
 DOMAIN-SUFFIX,localnow.com
+DOMAIN-SUFFIX,m001.3691065.site
 DOMAIN-SUFFIX,migu.yang-1989.xyz
 DOMAIN-SUFFIX,naori-test.netgenx.site
 DOMAIN-SUFFIX,nba.3691065.site
@@ -285,6 +287,7 @@ DOMAIN-SUFFIX,s2host5.localnow.api.cms.amdvids.com
 DOMAIN-SUFFIX,s7aabb12.org
 DOMAIN-SUFFIX,s8host3.localnow.api.cms.amdvids.com
 DOMAIN-SUFFIX,samsunguk-lightning-now80s-samsunguk-n908q.amagi.tv
+DOMAIN-SUFFIX,sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw
 DOMAIN-SUFFIX,shiva.indianservers.st
 DOMAIN-SUFFIX,siloh-ns1.plutotv.net
 DOMAIN-SUFFIX,sis-global.prod.samsungtv.plus
@@ -329,12 +332,15 @@ IP-CIDR,103.255.250.187/32,no-resolve
 IP-CIDR,103.255.250.202/32,no-resolve
 IP-CIDR,103.255.250.203/32,no-resolve
 IP-CIDR,107.148.225.116/32,no-resolve
+IP-CIDR,138.199.2.180/32,no-resolve
 IP-CIDR,138.199.2.40/32,no-resolve
 IP-CIDR,143.244.60.76/32,no-resolve
 IP-CIDR,148.224.24.226/32,no-resolve
 IP-CIDR,148.224.24.81/32,no-resolve
 IP-CIDR,148.224.24.84/32,no-resolve
 IP-CIDR,148.224.26.151/32,no-resolve
+IP-CIDR,152.233.72.167/32,no-resolve
+IP-CIDR,152.233.94.39/32,no-resolve
 IP-CIDR,161.129.60.242/32,no-resolve
 IP-CIDR,172.110.219.253/32,no-resolve
 IP-CIDR,172.110.219.254/32,no-resolve
@@ -343,6 +349,7 @@ IP-CIDR,181.233.127.95/32,no-resolve
 IP-CIDR,185.149.233.121/32,no-resolve
 IP-CIDR,185.149.233.98/32,no-resolve
 IP-CIDR,185.243.7.161/32,no-resolve
+IP-CIDR,185.246.209.168/32,no-resolve
 IP-CIDR,185.6.14.43/32,no-resolve
 IP-CIDR,185.6.14.51/32,no-resolve
 IP-CIDR,185.6.14.67/32,no-resolve
@@ -374,6 +381,7 @@ IP-CIDR,194.59.59.90/32,no-resolve
 IP-CIDR,194.59.59.91/32,no-resolve
 IP-CIDR,194.76.0.50/32,no-resolve
 IP-CIDR,199.245.176.43/32,no-resolve
+IP-CIDR,206.212.242.58/32,no-resolve
 IP-CIDR,206.212.244.101/32,no-resolve
 IP-CIDR,206.212.244.23/32,no-resolve
 IP-CIDR,206.212.244.38/32,no-resolve
@@ -389,9 +397,12 @@ IP-CIDR,213.183.40.59/32,no-resolve
 IP-CIDR,213.183.47.66/32,no-resolve
 IP-CIDR,213.183.47.74/32,no-resolve
 IP-CIDR,213.183.47.82/32,no-resolve
+IP-CIDR,23.19.230.118/32,no-resolve
 IP-CIDR,23.237.104.106/32,no-resolve
 IP-CIDR,23.239.31.26/32,no-resolve
 IP-CIDR,23.80.81.134/32,no-resolve
+IP-CIDR,23.80.81.165/32,no-resolve
+IP-CIDR,41.180.140.146/32,no-resolve
 IP-CIDR,42.118.166.112/32,no-resolve
 IP-CIDR,42.118.166.114/32,no-resolve
 IP-CIDR,42.200.172.156/32,no-resolve
