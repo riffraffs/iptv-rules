@@ -81,6 +81,7 @@ payload:
   - DOMAIN-SUFFIX,amg02333-pbs-amg02333c6-lg-us-3175.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,amg16186-amg16186c1-amgplt0055.playout.now3.amagi.tv
+  - DOMAIN-SUFFIX,api.filegarden.com
   - DOMAIN-SUFFIX,app.do
   - DOMAIN-SUFFIX,atlanticflixtv.online
   - DOMAIN-SUFFIX,bbb-billi-xumo.otteravision.com
@@ -197,6 +198,7 @@ payload:
   - DOMAIN-SUFFIX,fast.hidns.vip
   - DOMAIN-SUFFIX,fastopen.live
   - DOMAIN-SUFFIX,ffef67628f584802af88ab884a963471.mediatailor.us-west-2.amazonaws.com
+  - DOMAIN-SUFFIX,freeandclear.info
   - DOMAIN-SUFFIX,freqsyndlin.redbull.com
   - DOMAIN-SUFFIX,ftv1.b-cdn.net
   - DOMAIN-SUFFIX,gvqzylrx77.execute-api.ap-southeast-2.amazonaws.com
